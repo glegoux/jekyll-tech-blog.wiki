@@ -1,0 +1,3 @@
+- Health Checker: http://status.glegoux.com
+- TLS/SSL Certificate Checker: https://www.digicert.com/help
+- Page Speed Checker: https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fglegoux.com
