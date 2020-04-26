@@ -2,4 +2,3 @@
 - The contents of iframe are not translated (see https://glegoux.com/contact/email page)
 - The iframes are not resized when completing a web form for example (see https://glegoux.com/contact/email page)
 - The static web server shows the list of its content (see https://glegoux.com/website)
-- URL without end of slash are preferred else you could have 404 HTTP response (see https://glegoux.com/home/)
