@@ -1,6 +1,6 @@
 **Table of contents**
 
-* [Welcome](https://github.com/glegoux/glegoux.github.io/wiki/Welcome)
+* [Home](https://github.com/glegoux/glegoux.github.io/wiki)
 * [User guide](https://github.com/glegoux/glegoux.github.io/wiki/User-guide)
   * [Quick started](https://github.com/glegoux/glegoux.github.io/wiki/Quick-started)
   * [Features](https://github.com/glegoux/glegoux.github.io/wiki/Features)
