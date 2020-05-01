@@ -1,6 +1,6 @@
 This project is a website template for a minimal, complete and nice blog. It is inspired mainly of [Medium](https://medium.com/) and [Google Developer Blog](https://developers.googleblog.com/).
 
-It is **completely free** for hosting with GitHub and for code source with this open source project. For you own domain name you can buy a domain name at your preferred supplier, as configured that easily, else you would have a default free domain name.
+It is **completely free** for hosting with GitHub and for code source with this open source project. For you own domain name you can buy a domain name at your preferred supplier, and configure that easily, else you will have a default free domain name.
 
 <table>
   <tr>
