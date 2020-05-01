@@ -5,13 +5,15 @@ You can configure one unique **original language** for your whole blog content, 
 A selection button allows to your visitors to choose its language and. See [lang macro](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/lang.html). The macro is put in the [header](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/header.html) and the [footer](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/footer.html) with `{% include lang.html %}`.
 
 <p align="center">
-<img width="150" alt="multi-language menu" src="https://user-images.githubusercontent.com/8628543/80845071-78a61a00-8c08-11ea-966c-6f8da0d432b5.png">
+<img width="150" alt="multi-language menu" src="https://user-images.githubusercontent.com/8628543/80845071-78a61a00-8c08-11ea-966c-6f8da0d432b5.png"><br>
+<i>Language menu<i>
 </p>
 
 When the translation is done, a **header text** at the top of the page. If the visitor browser is in another language than your original language and that you have configured this other language as available, **automatically the translation is done in this other language**; else no one translation is done, and page remains in your original chosen language.
 
 <p align="center">
-<img width="100%" src="https://user-images.githubusercontent.com/8628543/80845579-ebfc5b80-8c09-11ea-9091-f5a00034560d.png" alt="header text">
+<img width="100%" src="https://user-images.githubusercontent.com/8628543/80845579-ebfc5b80-8c09-11ea-9091-f5a00034560d.png" alt="header text"><br>
+<i>Header text<i>
 </p>
 
 See it in the [default layout](https://github.com/glegoux/glegoux.github.io/blob/master/_layouts/default.html) with the `id="original-lang"` HTML element.
