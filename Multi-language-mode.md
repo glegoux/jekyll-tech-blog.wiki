@@ -4,9 +4,9 @@ The multi-language mode is implemented "Google Translate's Website Translator" b
   <img width="50" height="50" src="https://user-images.githubusercontent.com/8628543/80845400-5f519d80-8c09-11ea-81d5-7d43f18b9d08.png" alt="google translate logo">
 </p>
 
-You can configure your **original language** where your whole blog content is written, and **others available languages** for the translations. See the available language codes, and the [configuration language](https://github.com/glegoux/glegoux.github.io/blob/master/_data/config.yml).
+You can configure your **original language** where your whole blog content is written, and **others available languages** for the translations. See the available [language codes](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/google-translate.html) in `LANGUAGES` variables, and the [configuration language](https://github.com/glegoux/glegoux.github.io/blob/master/_data/config.yml) in `lang` section.
 
-A selection button is at the top right in the header to allow to your visitors to choose theirs languages and in the header. See .
+A selection button allows to your visitors to choose its language and. See [lang widget](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/lang.html). The widget is put in the [header](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/header.html) and the [footer](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/footer.html) with `{% include lang.html %}`.
 
 <p align="center">
 <img width="150" alt="multi-language menu" src="https://user-images.githubusercontent.com/8628543/80845071-78a61a00-8c08-11ea-966c-6f8da0d432b5.png">
