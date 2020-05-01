@@ -4,7 +4,7 @@ The multi-language mode is implemented "Google Translate's Website Translator" b
   <img width="50" height="50" src="https://user-images.githubusercontent.com/8628543/80845400-5f519d80-8c09-11ea-81d5-7d43f18b9d08.png" alt="google translate logo">
 </p>
 
-You can configure your **original language** where your whole blog content is written, and **others available languages** for the translations. See the [available language codes](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/google-translate.html) in `LANGUAGES` variables, and the [language configuration](https://github.com/glegoux/glegoux.github.io/blob/master/_data/config.yml) in `lang` section.
+You can configure one unique **original language** for your whole blog content, and **others available languages** for the translations. See the [available language codes](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/google-translate.html) in `LANGUAGES` variables, and the [language configuration](https://github.com/glegoux/glegoux.github.io/blob/master/_data/config.yml) in `lang` section.
 
 A selection button allows to your visitors to choose its language and. See [lang macro](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/lang.html). The macro is put in the [header](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/header.html) and the [footer](https://github.com/glegoux/glegoux.github.io/blob/master/_includes/footer.html) with `{% include lang.html %}`.
 
