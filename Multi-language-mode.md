@@ -1,6 +1,4 @@
-The multi-language mode is implemented "Google Translate's Website Translator" button. You can use your **original language** where your whole blog content is written, and **others languages** for the translations.
-
-See Configuration.
+The multi-language mode is implemented "Google Translate's Website Translator" button. You can use your **original language** where your whole blog content is written, and **others languages** for the translations. See Configuration.
 
 <p align="center">
   <img width="50" height="50" src="https://translate.google.com/about/website/images/translate_logo.png" alt="Google Translate Logo">
