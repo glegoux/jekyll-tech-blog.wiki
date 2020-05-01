@@ -15,11 +15,11 @@ You have a blog with a pagination for each article, your visitor have a nice **s
 
 You can write a simple text file and your article is automatically formatted and standardized as your other articles. And in this article you can share all contents as you want: presentation, video, diagram, math formula, code, quote, text, image, emoticon. See [Getting Started article](https://glegoux.com/blog/articles/2019/01/21/getting-started.html). 
 
+**Other authors** can also write on your blog, or you can write article with **several authors**.
+
 You have **all features**, that you need for your blog. See [Features](https://github.com/glegoux/glegoux.github.io/wiki/Features).
 
 In addition, the blog is highly visible, configurable and secure.
-
-**Other authors** can also write on your blog, or you can write article with **several authors**.
 
 # Visible
 
