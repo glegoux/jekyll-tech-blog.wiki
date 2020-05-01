@@ -1,9 +1,19 @@
-The multi-language mode is implemented "Google Translate's Website Translator" button. You can use your **original language** where your whole blog content is written, and **others languages** for the translations. See Configuration.
+The multi-language mode is implemented "Google Translate's Website Translator" button. 
 
 <p align="center">
-  <img width="50" height="50" src="https://translate.google.com/about/website/images/translate_logo.png" alt="Google Translate Logo">
+  <img width="50" height="50" src="https://user-images.githubusercontent.com/8628543/80845400-5f519d80-8c09-11ea-81d5-7d43f18b9d08.png" alt="Google Translate Logo">
 </p>
 
-But the **translation** is done **on the fly**. The pros are to write only one article in your original language not need to write it each language or to store local translation files, but the cons is that the web search engine don't index your website in these other languages and the translation can be more approximate.
+You can configure your **original language** where your whole blog content is written, and **others available languages** for the translations. See the available language codes, and the configuration languages.
+
+A selection button is at the top right in the header to allow to your visitors to choose theirs languages:
+
+<p align="center">
+<img width="150" alt="multi-lang-menu" src="https://user-images.githubusercontent.com/8628543/80845071-78a61a00-8c08-11ea-966c-6f8da0d432b5.png">
+</p>
+
+When the translation is done, a header text at the top of the page. If the visitor browser is in another language than your original language and that you have configured this other language as available, automatically the translation is done in this other language.
+
+The **translation** is done **on the fly**. The pros are to write only one article in your original language not need to write it each language or to store local translation files, but the cons is that the web search engine don't index your website in these other languages and the translation can be more approximate.
 
 /!\ The Google team does no more maintain the "Google Translate's Website Translator" button, see [here](https://translate.google.com/intl/en/about/website/). But it does not affect existing use of the Website Translator.
