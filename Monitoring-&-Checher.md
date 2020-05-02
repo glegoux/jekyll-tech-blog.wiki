@@ -1,4 +1,4 @@
-- Health Checker: http://status.glegoux.com
-- TLS/SSL Certificate Checker: https://www.digicert.com/help
-- Page Speed Checker: https://developers.google.com/speed/pagespeed/insights
-- Mobile Optimization test: https://search.google.com/test/mobile-friendly
+- Health checker: http://status.glegoux.com
+- TLS/SSL certificate checker: https://www.digicert.com/help
+- Page speed checker: https://developers.google.com/speed/pagespeed/insights
+- Mobile optimization tester: https://search.google.com/test/mobile-friendly
