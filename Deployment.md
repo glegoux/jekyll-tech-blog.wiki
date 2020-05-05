@@ -1,5 +1,3 @@
-# Deployment
-
 * For deployment on [Github pages](https://github.com/pages):
 
 When you do a commit on `master` branch the website is automatically deployment. To force a new deployment you can create a empty commit a the `master` branch, and push it:
