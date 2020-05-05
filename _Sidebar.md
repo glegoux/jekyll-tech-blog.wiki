@@ -13,6 +13,7 @@
     * [Web form](https://github.com/glegoux/glegoux.github.io/wiki/Web-form)
     * [Responsive](https://github.com/glegoux/glegoux.github.io/wiki/Responsive)
   * [Configuration](https://github.com/glegoux/glegoux.github.io/wiki/Configuration)
+  * [Deployment](https://github.com/glegoux/glegoux.github.io/wiki/Deployment)
 * [Technical Stack](https://github.com/glegoux/glegoux.github.io/wiki/Technical-stack)
 * [Monitoring & Checher](https://github.com/glegoux/glegoux.github.io/wiki/Monitoring-&-Checher)
 * [Known issues](https://github.com/glegoux/glegoux.github.io/wiki/Known-issues)
