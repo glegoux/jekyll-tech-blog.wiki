@@ -20,3 +20,4 @@ For the **monitoring of glegoux.com**, you can see:
 - Link checker: https://validator.w3.org/checklink
 - Feed checker: https://validator.w3.org/feed
 - robots.txt checker: https://github.com/google/robotstxt
+- Embed checker: https://embed.ly/docs/explore/oembed?
