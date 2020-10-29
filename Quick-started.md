@@ -1,6 +1,6 @@
 Compatible for all operating system on your workstation.
 
-* For Linux, Mac OS, and WSL host:
+* For Linux, macOS, and WSL hosts:
 
 Required: 
 - bash: https://www.gnu.org/software/bash/ (often installed by default)
@@ -23,7 +23,7 @@ Required:
 - ruby: https://www.ruby-lang.org/ (see [.ruby-version](https://github.com/glegoux/glegoux.github.io/blob/master/.ruby-version))
 - bundle: https://bundler.io/ 
 
-Run in your powershell terminal:
+Run in your PowerShell terminal:
 
 ~~~
 git clone https://github.com/glegoux/glegoux.github.io.git
