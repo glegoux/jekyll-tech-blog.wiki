@@ -10,11 +10,11 @@ Required:
 Run in your bash terminal:
 
 ~~~
-git clone https://github.com/glegoux/glegoux.github.io.git
-cd glegoux.github.io
+git clone git@github.com:glegoux/jekyll-blog.git
+cd ./jekyll-blog
 source bootsrap.sh
 make install
-make run
+make run-dev
 ~~~
 
 * For Windows host:
@@ -26,8 +26,8 @@ Required:
 Run in your PowerShell terminal:
 
 ~~~
-git clone https://github.com/glegoux/glegoux.github.io.git
-cd glegoux.github.io
+git clone git@github.com:glegoux/jekyll-blog.git
+cd ./jekyll-blog
 bundle update
-bundle exec jekyll serve --host localhost --port 4000 --incremental --config "_config.yml,_config_dev.yml" --no-watch
+JEKYLL_ENV=development bundle exec jekyll serve --host localhost --port 4000 --config "src/_core/_config.yml,src/_config.yml,src/_config_dev.yml" --incremental --drafts --unpublished --livereload
 ~~~
