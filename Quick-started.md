@@ -1,18 +1,20 @@
-Compatible for all operating system on your workstation.
+Compatible with all operating systems on your workstation.
 
-* For Linux, macOS, and WSL hosts:
+* For Linux, macOS, Windows and WSL hosts:
 
 Required: 
-- bash: https://www.gnu.org/software/bash/ (often installed by default)
-- make: https://www.gnu.org/software/make/ (often installed by default)
-- rvm: https://rvm.io/ (if you don't want use rvm, see Windows host installation)
+- `bash`: https://www.gnu.org/software/bash/ (often installed by default)
+- `make`: https://www.gnu.org/software/make/ (often installed by default)
+- `rvm`: https://rvm.io/ (if you don't want to use rvm, see Windows host installation)
+- `ruby`: https://www.ruby-lang.org/ install it with `rvm` with the version provided in the `.ruby-version` file of the project
+- `bundle`: https://bundler.io/ 
 
 Run in your bash terminal:
 
 ~~~
 git clone git@github.com:glegoux/jekyll-blog.git
 cd ./jekyll-blog
-source bootsrap.sh
+source bootstrap.sh
 make install
 make run-dev
 ~~~
@@ -20,8 +22,8 @@ make run-dev
 * For Windows host:
 
 Required:
-- ruby: https://www.ruby-lang.org/ (see [.ruby-version](https://github.com/glegoux/glegoux.github.io/blob/master/.ruby-version))
-- bundle: https://bundler.io/ 
+- `ruby`: https://www.ruby-lang.org/ install it with the version provided in the `.ruby-version` file of the project
+- `bundle`: https://bundler.io/ 
 
 Run in your PowerShell terminal:
 
