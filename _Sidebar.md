@@ -9,7 +9,6 @@
     * [Write article](https://github.com/glegoux/glegoux.github.io/wiki/Write-article)
     * [Multi author](https://github.com/glegoux/glegoux.github.io/wiki/Multi-author)
     * [Search bar](https://github.com/glegoux/glegoux.github.io/wiki/Search-bar)
-    * [Multi lang](https://github.com/glegoux/glegoux.github.io/wiki/Multi-lang)
     * [Web form](https://github.com/glegoux/glegoux.github.io/wiki/Web-form)
     * [Responsive](https://github.com/glegoux/glegoux.github.io/wiki/Responsive)
   * [Configuration](https://github.com/glegoux/glegoux.github.io/wiki/Configuration)
