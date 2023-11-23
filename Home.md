@@ -1,12 +1,12 @@
 This project is a website template for a minimal, complete and nice blog. 
-It is inspired mainly of [Medium](https://medium.com/) and [Google Developer Blog](https://developers.googleblog.com/). But, here you can configure and you are owner of your article 😄.
+It is inspired mainly of [Medium](https://medium.com/) and [Google Developer Blog](https://developers.googleblog.com/). But, here you can configure, and you are owner of your article 😄.
 
 It is **completely free** for hosting with GitHub and for code source with this open source project. To configure your own domain name you can buy a domain name at your preferred supplier, else you will have a default free domain name.
 
 <table>
   <tr>
     <td>
-        <img src="https://github.com/glegoux/glegoux.github.io/blob/develop/src/_core/static/img/meta/glegoux-com.png?raw=true"
+        <img src="https://github.com/glegoux/jekyll-tech-blog/main/develop/src/_core/static/img/meta/glegoux-com.png?raw=true"
              alt="cover blog" />
     </td>
   </tr>
@@ -24,11 +24,11 @@ In addition, the blog is highly visible, configurable and secure.
 
 # Visible
 
-First, the website is **responsive**, the render is beautiful for all devices as smartphone, tablet, laptop or desktop. Then, it is **optimized for web search engine**, your article will be correctly indexing by search engine as Google, Yahoo or Bing. You can use freely [Google Analytics](https://analytics.google.com/) to improve user experience and track the success for your blog.
+First, the website is **responsive**, the render is beautiful for all devices as smartphone, tablet, laptop or desktop. Then, it is **optimized for web search engine**, your article will be correctly indexing by search engine as Google, Yahoo or Bing. You can use freely [Google Analytics](https://analytics.google.com/) to improve user experience and track the success of your blog.
 
 # Configurable
 
-You can configure and change what you want, with **simple files of configuration**, and even **go to further** by coding easily your web component if you are developer.  
+You can configure and change what you want, with **simple files of configuration**, and even **go to further** by coding easily your web component if you are a developer.  
 
 # Secure
 
