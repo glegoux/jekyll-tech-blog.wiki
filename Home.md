@@ -6,7 +6,7 @@ It is **completely free** for hosting with GitHub and for code source with this 
 <table>
   <tr>
     <td>
-        <img src="https://github.com/glegoux/jekyll-tech-blog/main/develop/src/_core/static/img/meta/glegoux-com.png?raw=true"
+        <img src="https://raw.githubusercontent.com/glegoux/jekyll-tech-blog/main/doc/img/jekyll-tech-blog.png"
              alt="cover blog" />
     </td>
   </tr>
