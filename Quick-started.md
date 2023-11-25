@@ -1,4 +1,4 @@
-Compatible with all operating systems on your workstation.
+Compatible with all operating systems: Linux, macOS, WSL and Windows hosts.
 
 * For Linux, macOS, and WSL hosts:
 
