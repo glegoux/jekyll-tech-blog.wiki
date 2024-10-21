@@ -13,6 +13,7 @@
     * [Responsive](https://github.com/glegoux/glegoux.github.io/wiki/Responsive)
   * [Configuration](https://github.com/glegoux/glegoux.github.io/wiki/Configuration)
 * [Deployment](https://github.com/glegoux/glegoux.github.io/wiki/Deployment)
+* [Versioning](https://github.com/glegoux/glegoux.github.io/wiki/Versioning)
 * [Usage limits](https://github.com/glegoux/glegoux.github.io/wiki/Usage-limits)
 * [Technical Stack](https://github.com/glegoux/glegoux.github.io/wiki/Technical-stack)
 * [Monitoring & Checher](https://github.com/glegoux/glegoux.github.io/wiki/Monitoring-&-Checher)
