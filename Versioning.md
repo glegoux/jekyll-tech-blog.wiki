@@ -1,4 +1,4 @@
-# Versionning
+# Versioning
 
 Before updating the used versions, check the used versions.
 
