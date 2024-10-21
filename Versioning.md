@@ -23,8 +23,12 @@ TODO
 
 1. Check the last available release: https://www.ruby-lang.org/en/downloads/releases
 2. Update the `.ruby-version` file with this last version
-3. Check with `ruby --version`, and in `Gemfile.lock` that this last version is used
-4. Use `source bootstrap.sh` to use this last version with `rvm`
+3. Install this version with `rvm`: 
+~~~
+rvm install "ruby-<version>"
+~~~
+4. Check with `ruby --version`, and in `Gemfile.lock` that this last version is used
+5. Use `source bootstrap.sh` to use this last version with `rvm`
 
 - **Update `bundle` the tool to manage the ruby dependencies, called `gems`**
 
