@@ -4,4 +4,4 @@ See [Disk quota](https://help.github.com/en/github/managing-large-files/what-is-
 
 For deployment on [Github Pages](https://pages.github.com):
 
-See [Usage limits](https://help.github.com/en/github/working-with-github-pages/about-github-pages#usage-limits).
+See [Usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
