@@ -1,7 +1,7 @@
 **Table of contents**
 
 * [Home](https://github.com/glegoux/glegoux.github.io/wiki)
-* [Demo](https://github.com/glegoux/jekyll-tech-blog/wiki/Demo---Documentation---Wiki)
+* [Demo/Doc/Wiki](https://github.com/glegoux/jekyll-tech-blog/wiki/Demo---Documentation---Wiki)
 * [User guide](https://github.com/glegoux/glegoux.github.io/wiki/User-guide)
   * [Quick started](https://github.com/glegoux/glegoux.github.io/wiki/Quick-started)
   * [Features](https://github.com/glegoux/glegoux.github.io/wiki/Features)
