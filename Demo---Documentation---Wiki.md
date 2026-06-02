@@ -1,6 +1,8 @@
 # Demo
 
-Visit https://jekyll-tech-blog.netlify.app/ to explore an online example with both development and production versions.
+Explore online examples:
+- Simple: Visit the template [Jekyll Tech Blog demo](https://jekyll-tech-blog.netlify.app/?utm_source=chatgpt.com) to explore both the development and production versions.
+- Advanced: Check out the [glegoux.com website](https://glegoux.com/?utm_source=chatgpt.com), which I use to showcase my personal profile on the internet (the development version runs locally only).
 
 # Documentation
 
